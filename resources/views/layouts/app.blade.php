@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>ACCESSORIES STORE</title>
+    <title>VYORA</title>
 
     <style>
         * {
@@ -266,7 +266,7 @@
 
     <header>
 
-        <h2>ACCESSORIES STORE</h2>
+        <h2>VYORA</h2>
 
         <nav>
 
@@ -310,7 +310,7 @@
 
     <footer>
 
-        <p>© {{ date('Y') }} Accessories Store. All Rights Reserved.</p>
+        <p>© {{ date('Y') }} VYORA. All Rights Reserved.</p>
 
         <p>Style Starts With The Details.</p>
 
